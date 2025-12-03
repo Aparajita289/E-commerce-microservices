@@ -1,0 +1,19 @@
+### Java / Spring ###
+target/
+build/
+*.log
+
+### IDE ###
+.idea/
+*.iml
+.vscode/
+
+### OS ###
+.DS_Store
+
+### Maven ###
+.mvn/wrapper/maven-wrapper.jar
+
+### Redis / Kafka (no docker used, safe to ignore caches) ###
+dump.rdb
+
