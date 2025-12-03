@@ -17,3 +17,7 @@ build/
 ### Redis / Kafka (no docker used, safe to ignore caches) ###
 dump.rdb
 
+application.properties
+*.local
+*.secret
+.env
